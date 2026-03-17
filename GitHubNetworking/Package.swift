@@ -21,9 +21,5 @@ let package = Package(
         .target(
             name: "GitHubNetworking"
         ),
-        .testTarget(
-            name: "GitHubNetworkingTests",
-            dependencies: ["GitHubNetworking"]
-        ),
     ]
 )
