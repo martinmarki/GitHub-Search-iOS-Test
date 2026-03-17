@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5BE41E1A2F69960E009D0656 /* GitHubNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = 5BE41E192F69960E009D0656 /* GitHubNetworking */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5BC215A82F689839008B6D8F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -19,6 +23,7 @@
 /* Begin PBXFileReference section */
 		5BC2159A2F689834008B6D8F /* GitHubSearch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GitHubSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5BC215A72F689839008B6D8F /* GitHubSearchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GitHubSearchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BE41E172F6995BE009D0656 /* GitHubNetworking */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = GitHubNetworking; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -39,6 +44,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5BE41E1A2F69960E009D0656 /* GitHubNetworking in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -55,8 +61,10 @@
 		5BC215912F689834008B6D8F = {
 			isa = PBXGroup;
 			children = (
+				5BE41E172F6995BE009D0656 /* GitHubNetworking */,
 				5BC2159C2F689834008B6D8F /* GitHubSearch */,
 				5BC215AA2F68983A008B6D8F /* GitHubSearchTests */,
+				5BE41E182F69960E009D0656 /* Frameworks */,
 				5BC2159B2F689834008B6D8F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -68,6 +76,13 @@
 				5BC215A72F689839008B6D8F /* GitHubSearchTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5BE41E182F69960E009D0656 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -90,6 +105,7 @@
 			);
 			name = GitHubSearch;
 			packageProductDependencies = (
+				5BE41E192F69960E009D0656 /* GitHubNetworking */,
 			);
 			productName = GitHubSearch;
 			productReference = 5BC2159A2F689834008B6D8F /* GitHubSearch.app */;
@@ -460,6 +476,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5BE41E192F69960E009D0656 /* GitHubNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GitHubNetworking;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5BC215922F689834008B6D8F /* Project object */;
 }
