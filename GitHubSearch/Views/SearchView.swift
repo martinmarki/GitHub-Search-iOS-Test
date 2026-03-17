@@ -10,7 +10,7 @@ import SwiftUI
 struct SearchView: View {
     @Environment(\.colorScheme) private var colorScheme
     @State private var searchText = ""
-    @State private var repositories: [Repository] = []
+    @State private var viewModel = SearchViewModel(apiService: APIService())
 
     var body: some View {
         NavigationStack {
@@ -20,11 +20,11 @@ struct SearchView: View {
                         TextField("Search by name, owner, or topic", text: $searchText)
                             .textFieldStyle(.plain)
                             .submitLabel(.search)
-                            .onSubmit(search)
+                            .onSubmit { Task { await viewModel.search(query: searchText) } }
                         if !searchText.isEmpty {
                             Button {
                                 searchText = ""
-                                repositories = []
+                                viewModel.repositories = []
                             } label: {
                                 Image(systemName: "xmark.circle.fill")
                                     .foregroundStyle((colorScheme == .dark ? Color.white : Color.black).opacity(0.3))
@@ -37,7 +37,9 @@ struct SearchView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 12))
                     .padding(.horizontal)
 
-                    Button(action: search) {
+                    Button {
+                        Task { await viewModel.search(query: searchText) }
+                    } label: {
                         Label("Search", systemImage: "magnifyingglass")
                             .fontWeight(.semibold)
                     }
@@ -46,8 +48,13 @@ struct SearchView: View {
                     .disabled(searchText.isEmpty)
                 }
 
-                if !repositories.isEmpty {
-                    List(repositories) { repo in
+                if viewModel.isLoading {
+                    Spacer()
+                    ProgressView()
+                    Spacer()
+                    
+                } else if !viewModel.repositories.isEmpty {
+                    List(viewModel.repositories) { repo in
                         NavigationLink(value: repo) {
                             VStack(alignment: .leading, spacing: 4) {
                                 Text(repo.fullName)
@@ -86,13 +93,6 @@ struct SearchView: View {
             .navigationTitle("GitHub Search")
             .navigationBarTitleDisplayMode(.inline)
         }
-    }
-}
-
-private extension SearchView {
-    func search() {
-        // TODO
-        repositories = Repository.mocks
     }
 }
 
