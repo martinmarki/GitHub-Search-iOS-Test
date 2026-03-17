@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Repository: Codable, Identifiable {
+struct Repository: Codable, Identifiable, Hashable {
     let id: Int
     let name: String
     let fullName: String
