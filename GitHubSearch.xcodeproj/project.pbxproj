@@ -14,19 +14,11 @@
 			remoteGlobalIDString = 5BC215992F689834008B6D8F;
 			remoteInfo = GitHubSearch;
 		};
-		5BC215B22F68983A008B6D8F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 5BC215922F689834008B6D8F /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 5BC215992F689834008B6D8F;
-			remoteInfo = GitHubSearch;
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		5BC2159A2F689834008B6D8F /* GitHubSearch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GitHubSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5BC215A72F689839008B6D8F /* GitHubSearchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GitHubSearchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		5BC215B12F68983A008B6D8F /* GitHubSearchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GitHubSearchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -38,11 +30,6 @@
 		5BC215AA2F68983A008B6D8F /* GitHubSearchTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = GitHubSearchTests;
-			sourceTree = "<group>";
-		};
-		5BC215B42F68983A008B6D8F /* GitHubSearchUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = GitHubSearchUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -62,13 +49,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5BC215AE2F68983A008B6D8F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -77,7 +57,6 @@
 			children = (
 				5BC2159C2F689834008B6D8F /* GitHubSearch */,
 				5BC215AA2F68983A008B6D8F /* GitHubSearchTests */,
-				5BC215B42F68983A008B6D8F /* GitHubSearchUITests */,
 				5BC2159B2F689834008B6D8F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -87,7 +66,6 @@
 			children = (
 				5BC2159A2F689834008B6D8F /* GitHubSearch.app */,
 				5BC215A72F689839008B6D8F /* GitHubSearchTests.xctest */,
-				5BC215B12F68983A008B6D8F /* GitHubSearchUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -140,29 +118,6 @@
 			productReference = 5BC215A72F689839008B6D8F /* GitHubSearchTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		5BC215B02F68983A008B6D8F /* GitHubSearchUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 5BC215C12F68983A008B6D8F /* Build configuration list for PBXNativeTarget "GitHubSearchUITests" */;
-			buildPhases = (
-				5BC215AD2F68983A008B6D8F /* Sources */,
-				5BC215AE2F68983A008B6D8F /* Frameworks */,
-				5BC215AF2F68983A008B6D8F /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				5BC215B32F68983A008B6D8F /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5BC215B42F68983A008B6D8F /* GitHubSearchUITests */,
-			);
-			name = GitHubSearchUITests;
-			packageProductDependencies = (
-			);
-			productName = GitHubSearchUITests;
-			productReference = 5BC215B12F68983A008B6D8F /* GitHubSearchUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -177,10 +132,6 @@
 						CreatedOnToolsVersion = 26.3;
 					};
 					5BC215A62F689839008B6D8F = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = 5BC215992F689834008B6D8F;
-					};
-					5BC215B02F68983A008B6D8F = {
 						CreatedOnToolsVersion = 26.3;
 						TestTargetID = 5BC215992F689834008B6D8F;
 					};
@@ -202,7 +153,6 @@
 			targets = (
 				5BC215992F689834008B6D8F /* GitHubSearch */,
 				5BC215A62F689839008B6D8F /* GitHubSearchTests */,
-				5BC215B02F68983A008B6D8F /* GitHubSearchUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -216,13 +166,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		5BC215A52F689839008B6D8F /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		5BC215AF2F68983A008B6D8F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -246,13 +189,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5BC215AD2F68983A008B6D8F /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -260,11 +196,6 @@
 			isa = PBXTargetDependency;
 			target = 5BC215992F689834008B6D8F /* GitHubSearch */;
 			targetProxy = 5BC215A82F689839008B6D8F /* PBXContainerItemProxy */;
-		};
-		5BC215B32F68983A008B6D8F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 5BC215992F689834008B6D8F /* GitHubSearch */;
-			targetProxy = 5BC215B22F68983A008B6D8F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -498,46 +429,6 @@
 			};
 			name = Release;
 		};
-		5BC215C22F68983A008B6D8F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 2DMQHYMWA3;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.martinmarki.GitHubSearchUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = GitHubSearch;
-			};
-			name = Debug;
-		};
-		5BC215C32F68983A008B6D8F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 2DMQHYMWA3;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.martinmarki.GitHubSearchUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = GitHubSearch;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -564,15 +455,6 @@
 			buildConfigurations = (
 				5BC215BF2F68983A008B6D8F /* Debug */,
 				5BC215C02F68983A008B6D8F /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		5BC215C12F68983A008B6D8F /* Build configuration list for PBXNativeTarget "GitHubSearchUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				5BC215C22F68983A008B6D8F /* Debug */,
-				5BC215C32F68983A008B6D8F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
