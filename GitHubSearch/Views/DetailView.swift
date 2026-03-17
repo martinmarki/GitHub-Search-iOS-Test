@@ -14,29 +14,7 @@ struct DetailView: View {
     var body: some View {
         List {
             Section("Owner") {
-                HStack(spacing: 12) {
-                    AsyncImage(url: URL(string: repository.owner.avatarUrl)) { image in
-                        image
-                            .resizable()
-                            .scaledToFill()
-                    } placeholder: {
-                        Image(systemName: "person.circle.fill")
-                            .resizable()
-                            .foregroundStyle(.secondary)
-                    }
-                    .frame(width: 48, height: 48)
-                    .clipShape(Circle())
-
-                    Text(repository.owner.login)
-                        .font(.headline)
-
-                    Spacer()
-
-                    Link(destination: URL(string: repository.owner.htmlUrl)!) {
-                        Image(systemName: "arrow.up.right.square")
-                            .foregroundStyle(.gray)
-                    }
-                }
+                OwnerView(owner: repository.owner)
             }
 
             Section("Details") {
