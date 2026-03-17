@@ -18,6 +18,7 @@ final class SearchViewModel {
     var repositories: [Repository] = []
     var errorMessage: String?
     var isLoading = false
+    private(set) var lastSearchedQuery: String?
 
     func search(query: String) async {
         guard !query.isEmpty else { return }
@@ -25,6 +26,7 @@ final class SearchViewModel {
         isLoading = true
         defer { isLoading = false }
         errorMessage = nil
+        lastSearchedQuery = query
 
         do {
             let response = try await apiService.searchRepositories(query: query)

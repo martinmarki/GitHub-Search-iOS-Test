@@ -52,7 +52,18 @@ struct SearchView: View {
                     Spacer()
                     ProgressView()
                     Spacer()
-                    
+                } else if let errorMessage = viewModel.errorMessage {
+                    ContentUnavailableView(
+                        "Something went wrong",
+                        systemImage: "exclamationmark.triangle",
+                        description: Text(errorMessage)
+                    )
+                } else if viewModel.repositories.isEmpty, let query = viewModel.lastSearchedQuery {
+                    ContentUnavailableView(
+                        "No results for \"\(query)\"",
+                        systemImage: "magnifyingglass",
+                        description: Text("Try a different name, owner, or topic.")
+                    )
                 } else if !viewModel.repositories.isEmpty {
                     List(viewModel.repositories) { repo in
                         NavigationLink(value: repo) {
