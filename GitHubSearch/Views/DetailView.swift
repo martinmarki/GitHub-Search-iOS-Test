@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import GitHubNetworking
 
 struct DetailView: View {
     let repository: Repository
@@ -59,8 +60,4 @@ struct DetailView: View {
         .navigationTitle(repository.name)
         .navigationBarTitleDisplayMode(.inline)
     }
-}
-
-#Preview {
-    DetailView(repository: Repository.mocks[0])
 }

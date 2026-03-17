@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import GitHubNetworking
 
 struct SearchView: View {
     @Environment(\.colorScheme) private var colorScheme

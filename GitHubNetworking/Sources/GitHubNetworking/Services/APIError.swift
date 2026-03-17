@@ -1,13 +1,13 @@
 //
 //  APIError.swift
-//  GitHubSearch
+//  GitHubNetworking
 //
 //  Created by Martin on 2026. 03. 17..
 //
 
 import Foundation
 
-enum APIError: LocalizedError {
+public enum APIError: LocalizedError {
     case invalidURL
     case invalidResponse
     case noInternetConnection
@@ -16,7 +16,7 @@ enum APIError: LocalizedError {
     case networkError(URLError)
     case decodingFailed(Error)
 
-    var errorDescription: String? {
+    public var errorDescription: String? {
         switch self {
         case .invalidURL: "Failed to construct a valid request URL."
         case .invalidResponse: "The server returned an invalid response."

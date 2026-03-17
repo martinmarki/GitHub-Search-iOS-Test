@@ -1,17 +1,17 @@
 //
 //  APIService.swift
-//  GitHubSearch
+//  GitHubNetworking
 //
 //  Created by Martin on 2026. 03. 17..
 //
 
 import Foundation
 
-protocol APIServiceProtocol {
+public protocol APIServiceProtocol {
     func searchRepositories(query: String) async throws -> SearchResponse
 }
 
-struct APIService: APIServiceProtocol {
+public struct APIService: APIServiceProtocol {
     private let baseURL = URL(string: "https://api.github.com")
     private let decoder: JSONDecoder = {
         let decoder = JSONDecoder()
@@ -19,7 +19,9 @@ struct APIService: APIServiceProtocol {
         return decoder
     }()
 
-    func searchRepositories(query: String) async throws -> SearchResponse {
+    public init() {}
+
+    public func searchRepositories(query: String) async throws -> SearchResponse {
         let request = try makeRequest(path: "/search/repositories", queryItems: [
             URLQueryItem(name: "q", value: query),
             URLQueryItem(name: "page", value: "1"),
@@ -65,8 +67,8 @@ struct APIService: APIServiceProtocol {
 
         var request = URLRequest(url: url)
         request.setValue("application/vnd.github+json", forHTTPHeaderField: "Accept")
-        request.setValue("2026-03-10", forHTTPHeaderField: "X-GitHub-Api-Version")
-        
+        request.setValue("2022-11-28", forHTTPHeaderField: "X-GitHub-Api-Version")
+
         return request
     }
 }

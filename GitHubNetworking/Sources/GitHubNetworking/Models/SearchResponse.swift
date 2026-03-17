@@ -1,16 +1,16 @@
 //
 //  SearchResponse.swift
-//  GitHubSearch
+//  GitHubNetworking
 //
 //  Created by Martin on 2026. 03. 17..
 //
 
 import Foundation
 
-struct SearchResponse: Codable {
-    let totalCount: Int
-    let incompleteResults: Bool
-    let items: [Repository]
+public struct SearchResponse: Codable {
+    public let totalCount: Int
+    public let incompleteResults: Bool
+    public let items: [Repository]
 
     enum CodingKeys: String, CodingKey {
         case totalCount = "total_count"
