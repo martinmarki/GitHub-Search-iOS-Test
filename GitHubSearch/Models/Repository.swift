@@ -32,3 +32,32 @@ struct Repository: Codable, Identifiable {
         case owner
     }
 }
+
+extension Repository {
+    static let mocks: [Repository] = [
+        Repository(
+            id: 1,
+            name: "swift",
+            fullName: "apple/swift",
+            description: "The Swift Programming Language",
+            htmlUrl: "https://github.com/apple/swift",
+            stargazersCount: 67000,
+            forksCount: 10500,
+            createdAt: Date(timeIntervalSince1970: 1369785600),
+            updatedAt: Date(),
+            owner: .mock
+        ),
+        Repository(
+            id: 2,
+            name: "swift-package-manager",
+            fullName: "apple/swift-package-manager",
+            description: "The Package Manager for the Swift Programming Language",
+            htmlUrl: "https://github.com/apple/swift-package-manager",
+            stargazersCount: 9500,
+            forksCount: 1300,
+            createdAt: Date(timeIntervalSince1970: 1422057600),
+            updatedAt: Date(),
+            owner: .mock
+        )
+    ]
+}

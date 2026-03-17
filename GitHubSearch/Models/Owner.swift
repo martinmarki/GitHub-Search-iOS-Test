@@ -18,3 +18,11 @@ struct Owner: Codable {
         case htmlUrl = "html_url"
     }
 }
+
+extension Owner {
+    static let mock = Owner(
+        login: "apple",
+        avatarUrl: "https://avatars.githubusercontent.com/u/10639145",
+        htmlUrl: "https://github.com/apple"
+    )
+}
