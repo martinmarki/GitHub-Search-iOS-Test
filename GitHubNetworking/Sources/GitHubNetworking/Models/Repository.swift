@@ -19,6 +19,30 @@ public struct Repository: Codable, Identifiable, Hashable {
     public let updatedAt: Date
     public let owner: Owner
 
+    public init(
+        id: Int,
+        name: String,
+        fullName: String,
+        description: String?,
+        htmlUrl: String,
+        stargazersCount: Int,
+        forksCount: Int,
+        createdAt: Date,
+        updatedAt: Date,
+        owner: Owner
+    ) {
+        self.id = id
+        self.name = name
+        self.fullName = fullName
+        self.description = description
+        self.htmlUrl = htmlUrl
+        self.stargazersCount = stargazersCount
+        self.forksCount = forksCount
+        self.createdAt = createdAt
+        self.updatedAt = updatedAt
+        self.owner = owner
+    }
+
     enum CodingKeys: String, CodingKey {
         case id
         case name
